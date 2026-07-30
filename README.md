@@ -11,10 +11,15 @@ Skills are reusable prompt templates that teach Claude Code how to perform compl
 | Skill | Description | Use Case |
 |-------|-------------|----------|
 | **fix-ticket** | End-to-end bug fix pipeline: read Jira ticket, research, implement fix, review, commit, push, deploy, update ticket | Bug fixing with full CI/CD integration |
+| **fix-sentry** | Scan unresolved Sentry errors, group root causes, implement tested fixes, deploy, and resolve issues | Production error remediation |
 | **develop-team** | Full feature development with parallel research agents, planning, phased implementation, review, and PR creation | Feature development from Jira ticket to PR |
 | **review-team** | 5-agent PR review with Devil's Advocate adversarial filtering. Only findings that survive cross-examination make the final report | High-confidence PR reviews |
 | **review-fix** | Automated review-fix loop: 8 parallel reviewers, auto-fix quick items, accumulate strategic items | Pre-PR code quality automation |
 | **playwright-qa-cli** | Headless browser QA testing via `playwright-cli`. Provisions test users, logs in, navigates, screenshots, generates reports | Automated QA verification |
+| **scoop** | Analyze YouTube videos, comments, and transcripts to rank audience content gaps | Content opportunity research |
+| **set-kpi** | Build KPI, compensation, screening, and hiring documents for contractor roles | Contractor hiring and performance planning |
+| **telegram-formatting** | Format concise Telegram bot replies with valid MarkdownV2 escaping | Telegram response formatting |
+| **xquik-social-monitoring** | Collect structured X post and audience data with Xquik Apify Actors | Launch, market, competitor, and audience research |
 
 PRs welcome for additional skills!
 
@@ -58,6 +63,9 @@ startup-claude-skills/
       SKILL.md
       references/
         qa-integration.md
+    fix-sentry/                   # Sentry error remediation pipeline
+      SKILL.md
+      CONFIG.template.md
     develop-team/                 # Full feature development pipeline
       SKILL.md
       references/
@@ -76,6 +84,14 @@ startup-claude-skills/
         cleanup.md
         provision.md
         report-templates.md
+    scoop/                        # YouTube content gap analysis
+      SKILL.md
+    set-kpi/                      # Contractor KPI and hiring documents
+      SKILL.md
+    telegram-formatting/          # Telegram MarkdownV2 response formatting
+      SKILL.md
+    xquik-social-monitoring/      # X research with Xquik Apify Actors
+      SKILL.md
 ```
 
 ## Requirements
