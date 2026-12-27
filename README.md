@@ -16,6 +16,8 @@ Skills are reusable prompt templates that teach Claude Code how to perform compl
 | **review-fix** | Automated review-fix loop: 8 parallel reviewers, auto-fix quick items, accumulate strategic items | Pre-PR code quality automation |
 | **playwright-qa-cli** | Headless browser QA testing via `playwright-cli`. Provisions test users, logs in, navigates, screenshots, generates reports | Automated QA verification |
 
+| **rankinpublic-submit** | Submit SaaS/web products to RankInPublic (DR 55 directory) via keyless JSON API (`POST /api/agent/submit`, no login/API key) | Startup launch & DR 55 backlinks |
+
 PRs welcome for additional skills!
 
 ## Quick Start
